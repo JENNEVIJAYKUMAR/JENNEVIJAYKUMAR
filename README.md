@@ -84,10 +84,10 @@ I focus on practical, reliable AI engineering: improving **retrieval relevance, 
 
 | Project | What I Did | Tech |
 |---|---|---|
-| 🤖 **Autonomous AI Agent** | Built an agent for multi-step workflow automation: tool execution, document retrieval, email generation, and appraisal/performance-management workflows | `LangChain` `LangGraph` `RAG` `MCP` |
-| 📊 **Enterprise Analytics Platform** | Natural-language analytics that lets leadership query employee insights, replacing manual reporting | `RAG` `Embeddings` `Semantic Search` |
-| 🧠 **RAG Evaluation** | Evaluated RAG responses on retrieval relevance, contextual accuracy, and generation quality; analyzed failure patterns to improve reliability | `RAG Evaluation` `Reranking` |
-| 💬 **Enterprise AI Assistant** | Worked on tokenization, chunking, and embedding workflows; applied prompt/context engineering and reranking to reduce hallucinations | `Prompt Engineering` `Context Engineering` |
+| 🤖 **MetaMate**: Autonomous AI Agent | Built an agent for multi-step workflow automation: tool execution, document retrieval, email generation, and appraisal/performance-management workflows | `LangChain` `LangGraph` `RAG` `MCP` |
+| 📊 **DataMate**: Enterprise Analytics Platform | Natural-language analytics that lets leadership query employee insights, replacing manual reporting | `RAG` `Embeddings` `Semantic Search` |
+| 🧠 **Muse**: Personal AI Agent App | Evaluated RAG responses on retrieval relevance, contextual accuracy, and generation quality; analyzed failure patterns to improve reliability | `RAG Evaluation` `Reranking` |
+| 💬 **Meta AI App**: Enterprise AI Assistant | Worked on tokenization, chunking, and embedding workflows; applied prompt/context engineering and reranking to reduce hallucinations | `Prompt Engineering` `Context Engineering` |
 
 > 🔒 *Enterprise work is proprietary; descriptions are intentionally high-level.*
 
@@ -134,8 +134,10 @@ An NLP and machine learning app that analyzes PDF resumes and returns actionable
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JENNEVIJAYKUMAR&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JENNEVIJAYKUMAR&layout=compact&theme=tokyonight&hide_border=true" />
+![Followers](https://img.shields.io/github/followers/JENNEVIJAYKUMAR?style=for-the-badge&logo=github&color=2c5364)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJENNEVIJAYKUMAR&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=203a43)
+![Top Language](https://img.shields.io/github/languages/top/JENNEVIJAYKUMAR/JenneAI?style=for-the-badge&logo=python&logoColor=white&color=3776AB)
+![Last Commit](https://img.shields.io/github/last-commit/JENNEVIJAYKUMAR/JenneAI?style=for-the-badge&logo=git&logoColor=white&color=F05032)
 
 </div>
 

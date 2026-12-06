@@ -17,7 +17,7 @@ AI/ML Engineer with **3+ years of experience** building enterprise Generative AI
 
 I focus on practical, reliable AI engineering: improving **retrieval relevance, response quality, latency, and workflow efficiency**.
 
-- 🏢 AI/ML Engineer at **Hexaware Technologies** (client: **Meta**)
+- 🏢 AI/ML Engineer 
 - 🔭 Currently building agentic AI systems and RAG pipelines
 - 📈 Improved retrieval relevance by **35%** and response accuracy by **30%**
 - ⚙️ Automated internal enterprise workflows, reducing manual effort by **up to 80%**
@@ -81,8 +81,6 @@ I focus on practical, reliable AI engineering: improving **retrieval relevance, 
 ---
 
 ## 💼 Experience
-
-### AI/ML Engineer — Hexaware Technologies (Client: Meta) | Aug 2023 – Present
 
 - 🤖 Designed enterprise GenAI applications with **LLMs, RAG, reranking, LangChain, LangGraph, and MCP**, cutting manual effort by up to **80%**
 - 🔍 Built scalable **RAG pipelines** (semantic search, embeddings, chunking, reranking): **+35% retrieval relevance, +30% response accuracy**

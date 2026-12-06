@@ -9,6 +9,7 @@
 Building practical AI solutions that turn complex problems into intelligent, useful applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-JENNEVIJAYKUMAR-181717?style=for-the-badge&logo=github)](https://github.com/JENNEVIJAYKUMAR)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijaykumarjenne/)
 [![Profile Views](https://komarev.com/ghpvc/?username=JENNEVIJAYKUMAR&style=for-the-badge&color=blue)](https://github.com/JENNEVIJAYKUMAR)
 
 </div>
@@ -120,7 +121,7 @@ A machine learning and NLP application for analyzing resume content.
 ## 🤝 Connect With Me
 
 - 💻 GitHub: [@JENNEVIJAYKUMAR](https://github.com/JENNEVIJAYKUMAR)
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/)
+- 💼 LinkedIn: [vijaykumarjenne](https://www.linkedin.com/in/vijaykumarjenne/)
 
 ---
 

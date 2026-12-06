@@ -17,7 +17,6 @@ AI/ML Engineer with **3+ years of experience** building enterprise Generative AI
 
 I focus on practical, reliable AI engineering: improving **retrieval relevance, response quality, latency, and workflow efficiency**.
 
-- 🏢 AI/ML Engineer 
 - 🔭 Currently building agentic AI systems and RAG pipelines
 - 📈 Improved retrieval relevance by **35%** and response accuracy by **30%**
 - ⚙️ Automated internal enterprise workflows, reducing manual effort by **up to 80%**
@@ -51,7 +50,7 @@ I focus on practical, reliable AI engineering: improving **retrieval relevance, 
 
 **RAG & Vector Databases**
 
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square&logoColor=white)
 ![Semantic Search](https://img.shields.io/badge/Semantic%20Search-2C5364?style=flat-square&logoColor=white)
@@ -68,19 +67,11 @@ I focus on practical, reliable AI engineering: improving **retrieval relevance, 
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-<details>
-<summary>⚡ Quick icon view</summary>
-<br>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,pandas,numpy,git,github,githubactions,postman,mysql&perline=10" />
-</p>
-
-</details>
-
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
+
+### AI/ML Engineer | Aug 2023 – Present
 
 - 🤖 Designed enterprise GenAI applications with **LLMs, RAG, reranking, LangChain, LangGraph, and MCP**, cutting manual effort by up to **80%**
 - 🔍 Built scalable **RAG pipelines** (semantic search, embeddings, chunking, reranking): **+35% retrieval relevance, +30% response accuracy**
@@ -89,19 +80,53 @@ I focus on practical, reliable AI engineering: improving **retrieval relevance, 
 - 📊 Evaluated LLM outputs with structured quality metrics and user feedback to improve answer consistency
 - 🚀 Deployed Python AI services with **Streamlit and CI/CD pipelines**
 
----
-
-## 🚀 Featured Work
+### Selected Enterprise Projects
 
 | Project | What I Did | Tech |
 |---|---|---|
-| 🤖 **MetaMate**: Autonomous AI Agent | Built an agent for multi-step workflow automation: tool execution, document retrieval, email generation, and appraisal/performance-management workflows | `LangChain` `LangGraph` `RAG` `MCP` |
-| 📊 **DataMate**: Enterprise Analytics | AI-powered platform that lets leadership query employee insights in natural language, replacing manual reporting | `RAG` `Embeddings` `Semantic Search` |
-| 🧠 **Muse**: Personal AI Agent | Evaluated RAG responses on retrieval relevance, contextual accuracy, and generation quality; analyzed failure patterns to improve reliability | `RAG Evaluation` `Reranking` |
-| 💬 **Meta AI App**: Enterprise Assistant | Worked on tokenization, chunking, and embedding workflows; applied prompt/context engineering and reranking to reduce hallucinations | `Prompt Engineering` `Context Engineering` |
-| 🥽 **AR/VR Product Validation** | End-to-end validation of Meta Quest 2/Pro/3/3S and Ray-Ban Meta Smart Glasses; fed usability findings into UI/UX recommendations | `Usability Testing` `Cross-device QA` |
+| 🤖 **Autonomous AI Agent** | Built an agent for multi-step workflow automation: tool execution, document retrieval, email generation, and appraisal/performance-management workflows | `LangChain` `LangGraph` `RAG` `MCP` |
+| 📊 **Enterprise Analytics Platform** | Natural-language analytics that lets leadership query employee insights, replacing manual reporting | `RAG` `Embeddings` `Semantic Search` |
+| 🧠 **RAG Evaluation** | Evaluated RAG responses on retrieval relevance, contextual accuracy, and generation quality; analyzed failure patterns to improve reliability | `RAG Evaluation` `Reranking` |
+| 💬 **Enterprise AI Assistant** | Worked on tokenization, chunking, and embedding workflows; applied prompt/context engineering and reranking to reduce hallucinations | `Prompt Engineering` `Context Engineering` |
 
-> 🔒 *Work at Meta is proprietary; descriptions above are high-level. Public, open-source projects are pinned below.*
+> 🔒 *Enterprise work is proprietary; descriptions are intentionally high-level.*
+
+---
+
+## 🚀 Personal Projects
+
+### 🧠 [JenneAI](https://github.com/JENNEVIJAYKUMAR/JenneAI): LLM-Powered AI Assistant
+
+A ChatGPT-inspired conversational assistant with real-time streaming responses, built with Python and Streamlit.
+
+- ⚡ Streaming responses with Markdown rendering
+- 📌 Multi-chat management: create, rename, delete, and export conversations
+- 💾 Persistent conversation history and a dark-mode UI
+- 🚀 Deployed on Streamlit Cloud
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq%20API-F55036?style=flat-square&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://jenneai.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JENNEVIJAYKUMAR/JenneAI)
+
+### 📄 [JenneCoreML](https://github.com/JENNEVIJAYKUMAR/JenneCore-ML-Resume-Analyzer): AI Resume Analyzer
+
+An NLP and machine learning app that analyzes PDF resumes and returns actionable feedback for job seekers.
+
+- 📊 ATS compatibility score and automatic job-category prediction
+- 🧠 Resume parsing, skill extraction, and TF-IDF feature engineering
+- 💡 Personalized improvement and keyword-optimization suggestions
+- 🚀 Deployed on Streamlit Cloud
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLP-NLTK%20%7C%20TF--IDF-2C5364?style=flat-square&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://jennecoreml.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JENNEVIJAYKUMAR/JenneCore-ML-Resume-Analyzer)
 
 ---
 
@@ -112,17 +137,15 @@ I focus on practical, reliable AI engineering: improving **retrieval relevance, 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=JENNEVIJAYKUMAR&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JENNEVIJAYKUMAR&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=JENNEVIJAYKUMAR&theme=tokyonight&hide_border=true" height="170" />
-
 </div>
 
 ---
 
 ## 🏆 Achievements
 
-- 🌟 **Rockstar of the Month**, Hexaware Technologies (Nov 2024, Sep 2025)
-- 🥷 **Knowledge Ninja**, Q3 2024: technical excellence and continuous learning
-- 🚀 **Trailblazer Award**, Q2 2025: impactful contributions and innovation in enterprise projects
+- 🌟 **Rockstar of the Month** (Nov 2024, Sep 2025): outstanding performance and contributions
+- 🥷 **Knowledge Ninja** (Q3 2024): technical excellence and continuous learning
+- 🚀 **Trailblazer Award** (Q2 2025): impactful contributions and innovation in enterprise projects
 
 ---
 
